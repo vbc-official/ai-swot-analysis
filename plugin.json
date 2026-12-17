@@ -1,0 +1,18 @@
+{
+  "name": "ai-swot-analysis",
+  "displayName": "AI SWOT Analysis - Conduct evidence-based SWOT and TOWS cross-matrix strategy action plans | Phân tích ma trận SWOT và kết hợp chiến lược hành động TOWS dựa trên dữ liệu thực tế",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/ai-swot-analysis",
+  "homepage": "https://github.com/vbc-official/ai-swot-analysis",
+  "description": "Conduct evidence-based SWOT and TOWS cross-matrix strategy action plans. Phân tích ma trận SWOT và kết hợp chiến lược hành động TOWS dựa trên dữ liệu thực tế. Target: Executives, Managers, Students / Quản lý, Doanh nghiệp, Sinh viên.",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Analyze a company, product, project, career move, or academic case study using SWOT",
+    "Turn a static list of Strengths, Weaknesses, Opportunities, and Threats into concrete strategic initiatives via a TOWS matrix",
+    "Audit an existing SWOT draft for common mistakes (e.g., mixing internal weaknesses with external threats, or listing vague opinions without evidence)"
+  ]
+}
