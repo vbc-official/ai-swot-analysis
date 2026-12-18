@@ -1,7 +1,7 @@
 ---
 name: ai-swot-analysis
 description: >-
-  Use when applying AI SWOT Analysis: Conduct evidence-based SWOT and TOWS cross-matrix strategy action plans. Phân tích ma trận SWOT và kết hợp chiến lược hành động TOWS dựa trên dữ liệu thực tế.
+  Use when you need to conduct evidence-based SWOT and TOWS cross-matrix strategy action plans | Kích hoạt khi cần phân tích ma trận SWOT và kết hợp chiến lược hành động TOWS dựa trên dữ liệu thực tế.
 ---
 
 # AI SWOT Analysis
