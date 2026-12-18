@@ -1,12 +1,7 @@
 ---
 name: ai-swot-analysis
-description: "Conduct evidence-based SWOT and TOWS cross-matrix strategy action plans. Phân tích ma trận SWOT và kết hợp chiến lược hành động TOWS dựa trên dữ liệu thực tế."
-metadata:
-  title: "AI SWOT Analysis"
-  group: "Global Bilingual"
-  target_users: "Executives, Managers, Students / Quản lý, Doanh nghiệp, Sinh viên"
-  menu_categories: ["Business", "Data & Analytics"]
-  version: "1.0.0"
+description: >-
+  Use when applying AI SWOT Analysis: Conduct evidence-based SWOT and TOWS cross-matrix strategy action plans. Phân tích ma trận SWOT và kết hợp chiến lược hành động TOWS dựa trên dữ liệu thực tế.
 ---
 
 # AI SWOT Analysis
